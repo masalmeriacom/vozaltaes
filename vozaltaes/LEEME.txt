@@ -1,0 +1,46 @@
+VOZALTA · CÓMO ACTUALIZAR LA WEB
+
+PUBLICAR UN ARTÍCULO NUEVO (2 pasos, desde la web de GitHub)
+1. En el repositorio, abre la carpeta blog/posts y pulsa "Add file > Create new file".
+   Nombre del archivo: mi-articulo.md (solo minúsculas, números y guiones). Copia el modelo de _plantilla.md y escribe tu texto. No pongas el título dentro del texto.
+2. Abre blog/posts.json, pulsa el lápiz (editar) y añade un bloque al principio de la lista:
+   {"slug":"mi-articulo","titulo":"Título del artículo","fecha":"2026-12-05","resumen":"Una o dos frases."},
+   (el slug debe coincidir con el nombre del archivo sin .md; cuida las comas).
+Pulsa "Commit changes". En un minuto aparece publicado.
+
+CAMBIAR EL CORREO DE CONTACTO: busca info@vozalta.es en assets/app.js, contacto.html, aviso-legal.html y privacidad.html.
+DATOS LEGALES: sustituye [DATO PENDIENTE] en aviso-legal.html y privacidad.html.
+
+--------------------------------------------------------------
+NOVEDADES: Medios digitales, Consultoría (con consultoría deportiva), Productos y Certificaciones
+
+PRESENTACIÓN CORPORATIVA (botón «Descargar PDF»)
+Sube tu PDF a la carpeta assets con este nombre exacto: presentacion-corporativa-vozalta.pdf
+Mientras el archivo no exista, el botón muestra «Solicitar la presentación» y lleva al formulario de contacto.
+
+CERTIFICACIONES
+En nosotros.html (sección Certificaciones, al final) hay un comentario para enlazar el PDF de cada certificado dentro de cada tarjeta.
+
+SERVICIOS ADICIONALES
+Están en servicios.html (sección con id="adicionales"). Cada servicio es un <li> dentro de su grupo.
+
+--------------------------------------------------------------
+GRÁFICOS DE ESTUDIOS (assets/casos.json)
+Cada bloque (clave a, b, c) corresponde a una pestaña. Para mostrar un caso real:
+ - tipo: cámbialo de "modelo" a "caso".
+ - titulo, etiquetas y valores: tus datos (misma cantidad de etiquetas que de valores).
+ - pie: describe el caso sin identificar al cliente. Ejemplo: "Caso anonimizado · sector retail · pyme".
+ - proyeccion_desde: número de la primera barra que es proyección (o bórralo si no hay).
+Recomendación: publica solo casos con autorización escrita del cliente, sin nombres ni logos, con índices o rangos y no cifras exactas.
+
+--------------------------------------------------------------
+IMÁGENES Y VÍDEOS (opcionales)
+La web incluye ilustraciones propias en blanco, negro y degradado de marca. Si quieres usar fotos o vídeos reales, súbelos con estos nombres
+y sustituirán a la ilustración automáticamente (se muestran en blanco y negro con un tinte de marca para mantener la armonía):
+  assets/img/medios.jpg, consultoria.jpg, deporte.jpg, deporte-banner.jpg, nosotros.jpg, camara-4k.jpg, mp3.jpg
+  assets/video/deporte.mp4   (vídeo corto, sin sonido y ligero; opcional)
+Usa solo material libre de derechos (Unsplash, Pexels, Pixabay), descárgalo y guárdalo en tu web en lugar de enlazarlo, revisa la licencia
+de cada archivo y evita personas reconocibles o marcas visibles. Si no hay archivo, se ve la ilustración.
+
+PRODUCTOS
+Están en productos.html (ids camara y mp3). Cuando estén listos, cambia la etiqueta «Próximamente» y añade sus detalles.
