@@ -22,7 +22,7 @@ const B=$('#bars');
 if(B){const FB={
 a:{titulo:'Intención de compra por tramo de edad',unidad:'Índice 0–100',etiquetas:['18–24','25–34','35–44','45–54','55–64','65+'],valores:[58,81,74,62,44,31],pie:'Modelo de informe Vozalta · intención de compra por tramo de edad.'},
 b:{titulo:'Conversación digital: volumen semanal',unidad:'Índice 0–100',etiquetas:['S1','S2','S3','S4','S5','S6','S7','S8','S9','S10','S11','S12'],valores:[22,28,35,31,48,66,91,77,63,55,46,41],pie:'Modelo de informe Vozalta · volumen semanal de conversación sobre un producto.'},
-c:{titulo:'Adopción prevista de un producto nuevo',unidad:'Índice 0–100',etiquetas:['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'],valores:[12,18,25,33,41,50,58,67,74,80,85,90],proyeccion_desde:8,pie:'Modelo de informe Vozalta · adopción prevista; la zona rayada es proyección.'}};
+c:{titulo:'Adopción prevista de un servicio nuevo',unidad:'Índice 0–100',etiquetas:['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'],valores:[12,18,25,33,41,50,58,67,74,80,85,90],proyeccion_desde:8,pie:'Modelo de informe Vozalta · adopción prevista; la zona rayada es proyección.'}};
 let T=FB;const q=s=>String(s).replace(/[<>&"]/g,'');
 const set=k=>{const m=T[k]||FB[k];$$('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k==k));
 $('#pt').textContent=m.titulo||'';$('#pu').textContent=m.unidad||'';$('#cap').textContent=m.pie||'';
